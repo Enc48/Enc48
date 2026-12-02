@@ -61,10 +61,21 @@ networks, and automation that keep them running in production.
 
 <div align="center">
 
-<img alt="Thomas Vincent's GitHub stats" height="165"
-  src="https://github-readme-stats.vercel.app/api?username=Enc48&show_icons=true&title_color=FF5C1F&text_color=F4EFE6&icon_color=FF5C1F&bg_color=0D0C0A&hide_border=true&count_private=true" />
-<img alt="Top languages" height="165"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enc48&layout=compact&title_color=FF5C1F&text_color=F4EFE6&bg_color=0D0C0A&hide_border=true" />
+<img alt="Thomas Vincent's GitHub profile" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Enc48&theme=github_dark" />
+<br />
+<img alt="Thomas Vincent's GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Enc48&theme=github_dark" />
+<img alt="Top languages by repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Enc48&theme=github_dark" />
+<br />
+<img alt="Current contribution streak" src="https://streak-stats.demolab.com?user=Enc48&theme=dark&background=0D1117&border=2E343B&ring=FF5C1F&fire=FF5C1F&currStreakNum=F4EFE6&sideNums=F4EFE6&currStreakLabel=FF5C1F&sideLabels=F4EFE6&dates=F4EFE6" />
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h2>4+</h2><sub>YEARS EXPERIENCE</sub></td>
+    <td align="center" width="25%"><h2>13</h2><sub>PROJECTS SHIPPED</sub></td>
+    <td align="center" width="25%"><h2>52</h2><sub>SKILLS IN STACK</sub></td>
+    <td align="center" width="25%"><h2>10</h2><sub>CERTIFICATIONS</sub></td>
+  </tr>
+</table>
 
 </div>
 
@@ -83,39 +94,20 @@ Notes from production, mostly the parts nobody warns you about.
 
 **Languages**
 
-<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img alt="Java" src="https://img.shields.io/badge/Java-437291?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+<img alt="PHP, JavaScript, TypeScript, Go, Python, Java, Dart" src="https://skillicons.dev/icons?i=php,js,ts,go,python,java,dart&theme=dark" />
 
 **Frameworks & mobile**
 
-<img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img alt="Laravel, Flutter, Node.js" src="https://skillicons.dev/icons?i=laravel,flutter,nodejs&theme=dark" />
 
 **Data**
 
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img alt="PostgreSQL, MySQL, SQLite" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
 
 **Infrastructure & ops**
 
-<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+<img alt="Docker, Nginx, Linux, Cloudflare, GitHub Actions, Git" src="https://skillicons.dev/icons?i=docker,nginx,linux,cloudflare,githubactions,git&theme=dark" />
 <img alt="MikroTik" src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" />
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-| | | | |
-| --- | --- | --- | --- |
-| **4+**<br /><sub>years experience</sub> | **13**<br /><sub>projects shipped</sub> | **52**<br /><sub>skills in stack</sub> | **10**<br /><sub>certifications</sub> |
 
 ## Education & certifications
 
