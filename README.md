@@ -44,19 +44,18 @@ networks, and automation that keep them running in production.
 | # | Project | Stack |
 | --- | --- | --- |
 | 01 | [MOKITSU CONSULTANT](https://mokitsu.tvpmw.id) | IT Consulting · Custom Software · Web & Mobile Apps · System Design |
-| 02 | [xcode.ai.id](https://xcode.ai.id) | Go · LLM Gateway · Multi-provider Routing · Cloudflare |
-| 03 | [Flagship ERP Enterprise System](https://tvpmw.id/work/erp-enterprise-system) | Laravel · PHP · PostgreSQL · REST API · JWT · OAuth2 |
-| 04 | [Asistenmu](https://asistenmu.my.id) | Cloudflare Workers · D1 · Workers AI · Personal AI Assistant |
-| 05 | [Gembul Penasaran](https://www.youtube.com/channel/UCmSDbazScGManMuMEgoedTw) | Python · FFmpeg · TTS · AI video · YouTube Data API |
-| 06 | [Dunia Gembul](https://gembul.tvpmw.id/) | JavaScript · Web Audio API · PWA · Cloudflare Workers |
-| 07 | [Bible Kids](https://bible.tvpmw.id/) | JavaScript · PWA · Cloudflare Workers |
-| 08 | Automated DTO & Data Integration Hub | Sybase ASA 8 · MySQL · Google Drive API · FTP · ETL |
-| 09 | CRM System | REST API · relational schema |
-| 10 | SJM SIKEP | Java Native · REST API · JWT |
-| 11 | MySJM Mobile | Android · REST API · JWT |
-| 12 | SiAbsensi | Flutter · Google API |
-| 13 | Telegram ops bot | Python · Telegram Bot API |
-| 14 | [Portfolio & Blog](https://tvpmw.id) | Cloudflare Workers · D1 · Workers AI |
+| 02 | [Flagship ERP Enterprise System](https://tvpmw.id/work/erp-enterprise-system) | Laravel · PHP · PostgreSQL · REST API · JWT · OAuth2 |
+| 03 | [Asistenmu](https://asistenmu.my.id) | Cloudflare Workers · D1 · Workers AI · Personal AI Assistant |
+| 04 | [Gembul Penasaran](https://www.youtube.com/channel/UCmSDbazScGManMuMEgoedTw) | Python · FFmpeg · TTS · AI video · YouTube Data API |
+| 05 | [Dunia Gembul](https://gembul.tvpmw.id/) | JavaScript · Web Audio API · PWA · Cloudflare Workers |
+| 06 | [Bible Kids](https://bible.tvpmw.id/) | JavaScript · PWA · Cloudflare Workers |
+| 07 | Automated DTO & Data Integration Hub | Sybase ASA 8 · MySQL · Google Drive API · FTP · ETL |
+| 08 | CRM System | REST API · relational schema |
+| 09 | SJM SIKEP | Java Native · REST API · JWT |
+| 10 | MySJM Mobile | Android · REST API · JWT |
+| 11 | SiAbsensi | Flutter · Google API |
+| 12 | Telegram ops bot | Python · Telegram Bot API |
+| 13 | [Portfolio & Blog](https://tvpmw.id) | Cloudflare Workers · D1 · Workers AI |
 
 ## GitHub stats
 
@@ -116,7 +115,7 @@ Notes from production, mostly the parts nobody warns you about.
 
 | | | | |
 | --- | --- | --- | --- |
-| **4+**<br /><sub>years experience</sub> | **14**<br /><sub>projects shipped</sub> | **52**<br /><sub>skills in stack</sub> | **10**<br /><sub>certifications</sub> |
+| **4+**<br /><sub>years experience</sub> | **13**<br /><sub>projects shipped</sub> | **52**<br /><sub>skills in stack</sub> | **10**<br /><sub>certifications</sub> |
 
 ## Education & certifications
 
