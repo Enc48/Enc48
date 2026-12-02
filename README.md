@@ -35,7 +35,6 @@ networks, and automation that keep them running in production.
 
 - **Founder, [MOKITSU CONSULTANT](https://mokitsu.tvpmw.id)** — IT consulting, custom software, web & mobile apps, system design, and integration & automation.
 - **Enterprise ERP at PT. Sadar Jaya Mandiri** — owning the whole loop, from database design to the server it runs on.
-- **Building [xcode.ai.id](https://xcode.ai.id)** — an unlimited LLM API gateway, plus the routers and infra behind it.
 - **Open source** — contributions to [9router-go](https://github.com/luqman-v1/9router-go), a single-binary Go gateway that routes LLM traffic across providers ([PR #355](https://github.com/luqman-v1/9router-go/pull/355)).
 - **Available** for full-time or freelance work, remote-friendly — [thomasvincentpmw@gmail.com](mailto:thomasvincentpmw@gmail.com).
 
