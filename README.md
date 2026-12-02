@@ -4,17 +4,22 @@
   src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5C1F,100:0D0C0A&height=190&section=header&text=Thomas%20Vincent&fontSize=46&fontColor=F4EFE6&animation=twinkling&desc=Build.%20Deploy.%20Automate.&descSize=16&descAlignY=70" />
 
 <img alt="Full Stack Developer"
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1400&color=FF5C1F&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;Build.+Deploy.+Automate.;Full-Stack+%C2%B7+Mobile+%C2%B7+DevOps+%C2%B7+Automation+%C2%B7+AI+Systems;From+schema+design+to+the+server+it+runs+on" />
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1400&color=FF5C1F&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;Founder+%40+MOKITSU+CONSULTANT;Build.+Deploy.+Automate.;Full-Stack+%C2%B7+Mobile+%C2%B7+DevOps+%C2%B7+Automation+%C2%B7+AI+Systems;From+schema+design+to+the+server+it+runs+on" />
 
-**Full-stack developer in Surakarta, Indonesia (UTC+7).**<br />
-I build end to end — business needs, database design, APIs and apps, then the servers,<br />
+**Full-stack developer in Surakarta, Indonesia (UTC+7).**
+<br />
+I build end to end — business needs, database design, APIs and apps, then the servers,
+<br />
 networks, and automation that keep them running in production.
 
 <a href="https://tvpmw.id"><img alt="Website" src="https://img.shields.io/badge/tvpmw.id-FF5C1F?style=for-the-badge&logoColor=F4EFE6" /></a>
+<a href="https://mokitsu.tvpmw.id"><img alt="MOKITSU CONSULTANT" src="https://img.shields.io/badge/MOKITSU-FF5C1F?style=for-the-badge&logoColor=F4EFE6" /></a>
 <a href="https://tvpmw.id/cv.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download%20CV-0D0C0A?style=for-the-badge&logoColor=FF5C1F" /></a>
 <a href="https://www.linkedin.com/in/thomas-vincent-prasetya-mulia-witanto-218227215/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://instagram.com/thoms.vnct"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="mailto:thomasvincentpmw@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=Enc48&color=FF5C1F&style=flat-square" />
 
 </div>
 
@@ -28,7 +33,9 @@ networks, and automation that keep them running in production.
 
 ## Currently
 
+- **Founder, [MOKITSU CONSULTANT](https://mokitsu.tvpmw.id)** — IT consulting, custom software, web & mobile apps, system design, and integration & automation.
 - **Enterprise ERP at PT. Sadar Jaya Mandiri** — owning the whole loop, from database design to the server it runs on.
+- **Building [xcode.ai.id](https://xcode.ai.id)** — an unlimited LLM API gateway, plus the routers and infra behind it.
 - **Open source** — contributions to [9router-go](https://github.com/luqman-v1/9router-go), a single-binary Go gateway that routes LLM traffic across providers ([PR #355](https://github.com/luqman-v1/9router-go/pull/355)).
 - **Available** for full-time or freelance work, remote-friendly — [thomasvincentpmw@gmail.com](mailto:thomasvincentpmw@gmail.com).
 
@@ -36,15 +43,31 @@ networks, and automation that keep them running in production.
 
 | # | Project | Stack |
 | --- | --- | --- |
-| 01 | [Flagship ERP Enterprise System](https://tvpmw.id/work/erp-enterprise-system) | Laravel · PHP · PostgreSQL · REST API · JWT · OAuth2 |
-| 02 | [Gembul Penasaran](https://www.youtube.com/channel/UCmSDbazScGManMuMEgoedTw) | Python · FFmpeg · TTS · AI video · YouTube Data API |
-| 03 | [Dunia Gembul](https://gembul.tvpmw.id/) | JavaScript · Web Audio API · PWA · Cloudflare Workers |
-| 04 | Automated DTO & Data Integration Hub | Sybase ASA 8 · MySQL · Google Drive API · FTP · ETL |
-| 05 | CRM System | REST API · relational schema |
-| 06 | SJM SIKEP | Java Native · REST API · JWT |
-| 07 | MySJM Mobile | Android · REST API · JWT |
-| 08 | SiAbsensi | Flutter · Google API |
-| 09 | Telegram ops bot | Python · Telegram Bot API |
+| 01 | [MOKITSU CONSULTANT](https://mokitsu.tvpmw.id) | IT Consulting · Custom Software · Web & Mobile Apps · System Design |
+| 02 | [xcode.ai.id](https://xcode.ai.id) | Go · LLM Gateway · Multi-provider Routing · Cloudflare |
+| 03 | [Flagship ERP Enterprise System](https://tvpmw.id/work/erp-enterprise-system) | Laravel · PHP · PostgreSQL · REST API · JWT · OAuth2 |
+| 04 | [Asistenmu](https://asistenmu.my.id) | Cloudflare Workers · D1 · Workers AI · Personal AI Assistant |
+| 05 | [Gembul Penasaran](https://www.youtube.com/channel/UCmSDbazScGManMuMEgoedTw) | Python · FFmpeg · TTS · AI video · YouTube Data API |
+| 06 | [Dunia Gembul](https://gembul.tvpmw.id/) | JavaScript · Web Audio API · PWA · Cloudflare Workers |
+| 07 | [Bible Kids](https://bible.tvpmw.id/) | JavaScript · PWA · Cloudflare Workers |
+| 08 | Automated DTO & Data Integration Hub | Sybase ASA 8 · MySQL · Google Drive API · FTP · ETL |
+| 09 | CRM System | REST API · relational schema |
+| 10 | SJM SIKEP | Java Native · REST API · JWT |
+| 11 | MySJM Mobile | Android · REST API · JWT |
+| 12 | SiAbsensi | Flutter · Google API |
+| 13 | Telegram ops bot | Python · Telegram Bot API |
+| 14 | [Portfolio & Blog](https://tvpmw.id) | Cloudflare Workers · D1 · Workers AI |
+
+## GitHub stats
+
+<div align="center">
+
+<img alt="Thomas Vincent's GitHub stats" height="165"
+  src="https://github-readme-stats.vercel.app/api?username=Enc48&show_icons=true&title_color=FF5C1F&text_color=F4EFE6&icon_color=FF5C1F&bg_color=0D0C0A&hide_border=true&count_private=true" />
+<img alt="Top languages" height="165"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enc48&layout=compact&title_color=FF5C1F&text_color=F4EFE6&bg_color=0D0C0A&hide_border=true" />
+
+</div>
 
 ## Writing
 
